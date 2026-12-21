@@ -60,6 +60,16 @@ Des équipes, un sablier, un chapeau plein de mots. On les décrit, puis un seul
 - **Trois manches** sur les mêmes mots : on se souvient, et ça devient possible
 - En réseau, tes coéquipiers devinent pendant que les autres surveillent
 
+## Qui de nous ?
+
+Une question, chacun désigne quelqu'un en secret. Puis on dépouille, et la table couronne son élu.
+
+<img src="images/qui-de-nous.png" alt="Qui de nous ? : la question, le vote, le dépouillement, la couronne" width="100%">
+
+- **310 questions**, des petits travers aux soirées sans filtre
+- **En secret ou au doigt** : un point si tu penses comme la table
+- **À deux**, voyez si vous êtes d'accord
+
 ## Comme vous voulez
 
 | | |
