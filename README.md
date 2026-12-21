@@ -50,6 +50,16 @@ Un mot chacun, un indice chacun. L'imposteur a un mot voisin… et il ne le sait
 - **L'ombre** n'a aucun mot : éliminée, elle peut encore tout gagner
 - Vote **au doigt** ou **en secret**, des points sur plusieurs manches
 
+## Le Chapeau
+
+Des équipes, un sablier, un chapeau plein de mots. On les décrit, puis un seul mot, puis on les mime.
+
+<img src="images/chapeau.png" alt="Le Chapeau : les équipes, la manche, le sablier et le bilan" width="100%">
+
+- **328 mots**, des monuments aux gestes du quotidien
+- **Trois manches** sur les mêmes mots : on se souvient, et ça devient possible
+- En réseau, tes coéquipiers devinent pendant que les autres surveillent
+
 ## Comme vous voulez
 
 | | |
