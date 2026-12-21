@@ -20,12 +20,25 @@ Le village s'endort, et l'application raconte. Pas de meneur : tout le monde jou
 - **Tout le monde** touche l'écran la nuit : impossible de deviner qui est qui
 - Trois décors : **le village**, **le camping**, **la coloc**
 
-## Action, vérité ou duel · Curseur
+## Action, vérité ou duel
 
-<img src="images/cartes-et-curseur.png" alt="Action, vérité ou duel, Curseur et l'Atelier" width="100%">
+Une cible, un bourreau, trois cartes. Refuser se paie en gage.
 
-- **Action, vérité ou duel** : une cible, un bourreau, et **plus de 1 500 cartes**. Refuser se paie en gage.
-- **Curseur** : place-toi en secret entre deux extrêmes, les autres devinent où. Le plus loin prend le gage.
+<img src="images/action-verite-duel.png" alt="Action, vérité ou duel : les modes, l'éventail, le gage et l'Atelier" width="100%">
+
+- **Plus de 1 500 cartes**, de doux à brûlant
+- Trois façons de gagner : **Classique**, **Survie**, **Équipes**
+- L'**Atelier** pour écrire tes propres cartes
+
+## Curseur
+
+Place-toi en secret entre deux extrêmes ; les autres devinent où.
+
+<img src="images/curseur.png" alt="Curseur : les modes, le tirage du sujet et le curseur" width="100%">
+
+- **570 échelles**, de « Chat / Chien » aux plus intimes
+- **En secret** ou en **débat**, seul ou en équipes
+- Le plus loin prend le gage
 
 ## Comme vous voulez
 
