@@ -40,6 +40,16 @@ Place-toi en secret entre deux extrêmes ; les autres devinent où.
 - **En secret** ou en **débat**, seul ou en équipes
 - Le plus loin prend le gage
 
+## L'Imposteur
+
+Un mot chacun, un indice chacun. L'imposteur a un mot voisin… et il ne le sait pas.
+
+<img src="images/imposteur.png" alt="L'Imposteur : les intrus, le mot, le vote et la fin de manche" width="100%">
+
+- **270 paires de mots**, de la cuisine au plus osé
+- **L'ombre** n'a aucun mot : éliminée, elle peut encore tout gagner
+- Vote **au doigt** ou **en secret**, des points sur plusieurs manches
+
 ## Comme vous voulez
 
 | | |
