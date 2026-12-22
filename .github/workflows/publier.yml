@@ -29,10 +29,10 @@ jobs:
           jq -er .notes livraison/version.json > notes.md
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Version inattendue"; exit 1; }
           [[ "$GITHUB_REF_NAME" == "livraison-$version" ]] || { echo "Branche inattendue"; exit 1; }
-          cat livraison/pia-pia.apk.* > pia-pia.apk
-          echo "$sha  pia-pia.apk" | sha256sum -c -
-          unzip -l pia-pia.apk | grep -q AndroidManifest.xml
-          gh release create "v$version" pia-pia.apk --target main --title "Pia pia pia! $version" --notes-file notes.md --latest
+          cat livraison/pia-pia-pia.apk.* > pia-pia-pia.apk
+          echo "$sha  pia-pia-pia.apk" | sha256sum -c -
+          unzip -l pia-pia-pia.apk | grep -q AndroidManifest.xml
+          gh release create "v$version" pia-pia-pia.apk --target main --title "Pia pia pia! $version" --notes-file notes.md --latest
       - name: Supprimer la branche de livraison
         if: always()
         run: git push origin --delete "$GITHUB_REF_NAME"
