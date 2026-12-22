@@ -32,7 +32,7 @@ jobs:
           cat livraison/pia-pia.apk.* > pia-pia.apk
           echo "$sha  pia-pia.apk" | sha256sum -c -
           unzip -l pia-pia.apk | grep -q AndroidManifest.xml
-          gh release create "v$version" pia-pia.apk --target main --title "Pia pia! $version" --notes-file notes.md --latest
+          gh release create "v$version" pia-pia.apk --target main --title "Pia pia pia! $version" --notes-file notes.md --latest
       - name: Supprimer la branche de livraison
         if: always()
         run: git push origin --delete "$GITHUB_REF_NAME"

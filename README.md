@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banniere.png" alt="Pia pia! Ce soir, on joue." width="100%">
+  <img src="images/banniere.png" alt="Pia pia pia! Ce soir, on joue." width="100%">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <a href="../../releases">Toutes les versions</a>
 </p>
 
-**Pia pia!** réunit des jeux de soirée dans un seul téléphone. Pas de compte, pas de pub, pas besoin d'Internet.
+**Pia pia pia!** réunit des jeux de soirée dans un seul téléphone. Pas de compte, pas de pub, pas besoin d'Internet.
 
 ## Loup-garou
 
