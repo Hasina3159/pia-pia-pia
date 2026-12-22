@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/pia-pia.apk"><b>⬇ Télécharger pour Android</b></a>
+  <a href="../../releases/latest/download/pia-pia-pia.apk"><b>⬇ Télécharger pour Android</b></a>
   &nbsp;·&nbsp;
   <a href="../../releases">Toutes les versions</a>
 </p>
@@ -81,7 +81,7 @@ Une question, chacun désigne quelqu'un en secret. Puis on dépouille, et la tab
 
 ## Installer
 
-1. Télécharge [**pia-pia.apk**](../../releases/latest/download/pia-pia.apk) sur ton téléphone Android.
+1. Télécharge [**pia-pia-pia.apk**](../../releases/latest/download/pia-pia-pia.apk) sur ton téléphone Android.
 2. Ouvre le fichier et autorise l'installation.
 
 Certains decks sont **réservés aux adultes** : ils sont signalés et demandent une confirmation.
