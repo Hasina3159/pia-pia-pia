@@ -70,6 +70,27 @@ Une question, chacun désigne quelqu'un en secret. Puis on dépouille, et la tab
 - **En secret ou au doigt** : un point si tu penses comme la table
 - **À deux**, voyez si vous êtes d'accord
 
+## Le Cercle
+
+Les jeux du café, sous la lampe : chacun sa main sur son téléphone, la table au milieu.
+
+<img src="images/le-cercle.png" alt="Le Cercle : le domino, le poker et les dés menteurs" width="100%">
+
+- **Domino** : double-six ou double-neuf, avec les variantes de chez toi
+- **Poker** : Hold'em ou Omaha, des jetons pour de faux, rien à parier pour de vrai
+- **Dés menteurs** : annonce, bluffe, crie « Menteur ! » ; un seul téléphone suffit
+- **Ardoise** : tu joues avec de vraies cartes, l'application compte les points
+
+## La soirée
+
+Enchaînez les jeux : un seul classement, et un sacre à la fin.
+
+<img src="images/soiree.png" alt="La soirée : l'accueil, le classement, le sacre et le souvenir" width="100%">
+
+- Les points se notent **tout seuls**, d'un jeu à l'autre
+- **Un titre** pour chacun : bluffeur, vedette, sang-froid…
+- **Un souvenir** à envoyer à toute la bande
+
 ## Comme vous voulez
 
 | | |
