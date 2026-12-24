@@ -102,7 +102,14 @@ Enchaînez les jeux : un seul classement, et un sacre à la fin.
 
 ## Installer
 
-1. Télécharge [**pia-pia-pia.apk**](../../releases/latest/download/pia-pia-pia.apk) sur ton téléphone Android.
+1. Télécharge l'appli sur ton téléphone Android (**Android 6** ou plus) :
+
+   | Ton téléphone | Fichier | À télécharger |
+   |---|---|---|
+   | **Je ne sais pas** | [**pia-pia-pia.apk**](../../releases/latest/download/pia-pia-pia.apk), va partout | **29 Mo** |
+   | **Récent** (depuis 2018 environ) | [**pia-pia-pia-recent.apk**](../../releases/latest/download/pia-pia-pia-recent.apk) | **24 Mo** |
+   | **Plus ancien** | [**pia-pia-pia-ancien.apk**](../../releases/latest/download/pia-pia-pia-ancien.apk) | **23 Mo** |
+
 2. Ouvre le fichier et autorise l'installation.
 
 Certains decks sont **réservés aux adultes** : ils sont signalés et demandent une confirmation.

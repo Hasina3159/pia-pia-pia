@@ -1,8 +1,7 @@
 name: Publier la version
 
-# Le dépôt privé pousse une branche « livraison-<version> » : l'APK en morceaux (un fichier Git ne
-# dépasse pas 100 Mo) et son empreinte. Ce dépôt les recolle, vérifie, crée la release, puis
-# supprime la branche.
+# Le dépôt privé pousse une branche « livraison-<version> » : les APK et leurs empreintes.
+# Ce dépôt vérifie, crée la release, puis supprime la branche.
 on:
   push:
     branches: ["livraison-*"]
@@ -19,20 +18,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Recoller l'APK et créer la release
+      - name: Vérifier les APK et créer la release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           version=$(jq -er .version livraison/version.json)
-          sha=$(jq -er .sha256 livraison/version.json)
           jq -er .notes livraison/version.json > notes.md
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Version inattendue"; exit 1; }
           [[ "$GITHUB_REF_NAME" == "livraison-$version" ]] || { echo "Branche inattendue"; exit 1; }
-          cat livraison/pia-pia-pia.apk.* > pia-pia-pia.apk
-          echo "$sha  pia-pia-pia.apk" | sha256sum -c -
-          unzip -l pia-pia-pia.apk | grep -q AndroidManifest.xml
-          gh release create "v$version" pia-pia-pia.apk --target main --title "Pia pia pia! $version" --notes-file notes.md --latest
+          cd livraison
+          sha256sum -c empreintes.txt
+          for a in pia-pia-pia.apk pia-pia-pia-recent.apk pia-pia-pia-ancien.apk; do unzip -l "$a" | grep AndroidManifest.xml > /dev/null; done
+          gh release create "v$version" pia-pia-pia.apk pia-pia-pia-recent.apk pia-pia-pia-ancien.apk --target main --title "Pia pia pia! $version" --notes-file ../notes.md --latest
       - name: Supprimer la branche de livraison
         if: always()
         run: git push origin --delete "$GITHUB_REF_NAME"
