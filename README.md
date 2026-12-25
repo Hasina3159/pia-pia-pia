@@ -26,7 +26,7 @@ Une cible, un bourreau, trois cartes. Refuser se paie en gage.
 
 <img src="images/action-verite-duel.png" alt="Action, vérité ou duel : les modes, l'éventail, le gage et l'Atelier" width="100%">
 
-- **Plus de 1 500 cartes**, de doux à brûlant
+- **Plus de 2 000 cartes**, de doux à brûlant
 - Trois façons de gagner : **Classique**, **Survie**, **Équipes**
 - L'**Atelier** pour écrire tes propres cartes
 
@@ -36,7 +36,7 @@ Place-toi en secret entre deux extrêmes ; les autres devinent où.
 
 <img src="images/curseur.png" alt="Curseur : les modes, le tirage du sujet et le curseur" width="100%">
 
-- **570 échelles**, de « Chat / Chien » aux plus intimes
+- **Plus de 700 échelles**, de « Chat / Chien » aux plus intimes
 - **En secret** ou en **débat**, seul ou en équipes
 - Le plus loin prend le gage
 
@@ -46,7 +46,7 @@ Un mot chacun, un indice chacun. L'imposteur a un mot voisin… et il ne le sait
 
 <img src="images/imposteur.png" alt="L'Imposteur : les intrus, le mot, le vote et la fin de manche" width="100%">
 
-- **270 paires de mots**, de la cuisine au plus osé
+- **Plus de 450 paires de mots**, de la cuisine au plus osé
 - **L'ombre** n'a aucun mot : éliminée, elle peut encore tout gagner
 - Vote **au doigt** ou **en secret**, des points sur plusieurs manches
 
@@ -56,7 +56,7 @@ Des équipes, un sablier, un chapeau plein de mots. On les décrit, puis un seul
 
 <img src="images/chapeau.png" alt="Le Chapeau : les équipes, la manche, le sablier et le bilan" width="100%">
 
-- **328 mots**, des monuments aux gestes du quotidien
+- **Plus de 600 mots**, des monuments aux gestes du quotidien
 - **Trois manches** sur les mêmes mots : on se souvient, et ça devient possible
 - En réseau, tes coéquipiers devinent pendant que les autres surveillent
 
@@ -66,9 +66,19 @@ Une question, chacun désigne quelqu'un en secret. Puis on dépouille, et la tab
 
 <img src="images/qui-de-nous.png" alt="Qui de nous ? : la question, le vote, le dépouillement, la couronne" width="100%">
 
-- **310 questions**, des petits travers aux soirées sans filtre
+- **Plus de 450 questions**, des petits travers aux soirées sans filtre
 - **En secret ou au doigt** : un point si tu penses comme la table
 - **À deux**, voyez si vous êtes d'accord
+
+## Devine la règle
+
+L'un s'éloigne, les autres apprennent une règle secrète. Il revient, pose ses questions… et cherche ce qui cloche.
+
+<img src="images/devine-la-regle.png" alt="Devine la règle : les decks, celui qui cherche, la règle secrète et le sablier" width="100%">
+
+- **216 règles**, de doux à brûlant : entre potes, en couple, en famille
+- **3 à 12 joueurs**, ou **à deux** en couple : trois essais, deux indices, un sablier
+- Chacun son téléphone ? Un **traître** peut suivre une autre règle
 
 ## Le Cercle
 
