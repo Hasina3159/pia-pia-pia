@@ -116,9 +116,9 @@ Enchaînez les jeux : un seul classement, et un sacre à la fin.
 
    | Ton téléphone | Fichier | À télécharger |
    |---|---|---|
-   | **Je ne sais pas** | [**pia-pia-pia.apk**](../../releases/latest/download/pia-pia-pia.apk), va partout | **29 Mo** |
-   | **Récent** (depuis 2018 environ) | [**pia-pia-pia-recent.apk**](../../releases/latest/download/pia-pia-pia-recent.apk) | **24 Mo** |
-   | **Plus ancien** | [**pia-pia-pia-ancien.apk**](../../releases/latest/download/pia-pia-pia-ancien.apk) | **23 Mo** |
+   | **Je ne sais pas** | [**pia-pia-pia.apk**](../../releases/latest/download/pia-pia-pia.apk), va partout | **38 Mo** |
+   | **Récent** (depuis 2018 environ) | [**pia-pia-pia-recent.apk**](../../releases/latest/download/pia-pia-pia-recent.apk) | **33 Mo** |
+   | **Plus ancien** | [**pia-pia-pia-ancien.apk**](../../releases/latest/download/pia-pia-pia-ancien.apk) | **32 Mo** |
 
 2. Ouvre le fichier et autorise l'installation.
 
